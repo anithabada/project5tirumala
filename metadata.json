@@ -1,0 +1,6 @@
+{
+  "name": "TIRUMALA",
+  "description": "TIRUMALA - A premium and elegant AI-powered fashion e-commerce platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
